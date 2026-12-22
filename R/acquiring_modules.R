@@ -16,7 +16,7 @@
 #' }
 #' @export
 loadExam = function(exam_file, type=c("bioc","bm","gen","biol")){
-  tmp = readxl::read_excel(exam_file, sheet=1, skip = 20)
+  tmp = readxl::read_excel(exam_file, sheet=1, skip = 19)
   tmp = as.data.frame(tmp)
   shrinked_df = tmp[,c(3:7,9)]
   shrinked_df$norm = NA
